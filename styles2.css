@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+    
+    
+header{
+    max-height: 50px;
+    margin-bottom: 200px;
+  
+}
+
+
+
+header.jumbotron.text-center{
+    margin-bottom: auto;
+}
+h1{
+    font-weight: bold;
+}
+header p{
+font-size: 100px;
+font-weight: bold;
+}
+.alert.alert-danger{
+    border: 2px solid red;
+    border-radius: 10px;
+}
+.container {
+    display: flex; /* Enables flexbox layout ;*/
+    flex-direction: row; 
+    align-items: center; /* Aligns items vertically */
+    gap: 70px; /* Adds space between the image and the description */
+    max-width: 960px;
+    margin-left: 54px !important;
+    margin-top: 40px;
+}
+
+  
+  
+.navbar.navbar-expand-lg.navbar-light.bg-light {
+    background-color: rgb(193, 154, 107) !important;
+}
+.navbar-nav{
+    gap:47px
+}
+
+
+  .col-md-3.image-container{
+    width: 200px;
+    height: auto;
+  }
+
+  .col-md-9 {
+    font-size: 16px; /* Adjust font size */
+    line-height: 1.5; /* Improves readability */
+    max-width: 79% !important;
+    
+  }
+  
+
+
+
+
+footer {
+    background-color: lightgoldenrodyellow;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+

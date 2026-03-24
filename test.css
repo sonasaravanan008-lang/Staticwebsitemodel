@@ -1,0 +1,31 @@
+.col-md-2{
+    background-image:url("bg/sale.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;;
+}
+
+.col-md-2 header{
+  font-weight: bolder;
+  color: white;
+  font-size: x-large;
+}
+.col-md-2 h2{
+    margin: 30px;
+    color: white;
+}
+.col-md-2 h4{
+    margin: 20px;
+    color: white;
+}
+.navbar.navbar-expand-lg.navbar-light.bg-light {
+    background-color: rgb(193, 154, 107) !important;
+}
+.navbar-nav{
+    gap:47px
+}
+.col-md-10{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
